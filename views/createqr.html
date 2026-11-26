@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/jsqr/dist/jsQR.js"></script>
+    
+    <title>Document</title>
+</head>
+<body>
+    <header>
+    </header>
+
+    <main>
+        <h2>Generador de Código QR</h2>
+
+        <div>
+            <input id="texto" type="text" placeholder="Pega aquí el enlace">
+
+            <input id="nombre" type="text" placeholder="Nombre del archivo">
+
+            <button id="generar">
+                Generar QR
+            </button>
+
+            <div class="cont-qr">
+                <div id="qrcode">
+                </div>
+            </div>
+
+            <button id="descargar">
+                Descargar QR
+            </button>
+        </div>
+
+        <a href="../index copy.html">Atras</a>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <script src="assets/js/generador.js"></script>
+</body>
+</html>
